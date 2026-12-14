@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Специалисты · Санаторий имени Н. А. Семашко, Сочи</title>
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="directory.css">
+<script defer src="vendor/gsap.min.js"></script><script defer src="vendor/ScrollTrigger.min.js"></script><script defer src="motion.js"></script><script defer src="staff.js"></script><script defer src="directory.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"></head><body class="directory">
+<header class="site-header"><div class="site-header__inner"><a class="seal" href="index.html" aria-label="Санаторий Семашко, главная"><svg viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 30a16 16 0 0 1 32 0M28 3v5M9 10l4 4M47 10l-4 4M3 22l4 1M53 22l-4 1M3 33q6-5 12 0t12 0t12 0t14 0M3 41q6-5 12 0t12 0t12 0t14 0"/></svg><span>Семашко<small>Детский санаторий</small></span></a><nav class="site-nav"><a href="index.html#territory">Территория</a><a href="index.html#trip">Путёвки</a><a href="list-of-medical-professionals.html" aria-current="page">Специалисты</a><a href="index.html#contacts">Контакты</a></nav><button class="motion-toggle" data-motion-toggle aria-pressed="false" type="button">Отключить анимацию</button></div></header>
+<main>
+<section class="intro"><svg aria-hidden="true" viewBox="0 0 640 290" fill="none"><circle cx="414" cy="106" r="77" fill="#E9A76F"/><g stroke="#17616C" id="lines"></g></svg>
+<div class="frame"><p class="eyebrow">Платные услуги</p><h1>Специалисты</h1>
+<p>Найдите врача или сотрудника по фамилии, должности или направлению.</p></div></section>
+<div class="frame">
+<form role="search" id="filters">
+<label class="query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input aria-label="Поиск специалистов" id="q" type="search" placeholder="Например, Гужева или педиатр" autocomplete="off"></label>
+<select id="field" aria-label="Направление"><option value="">Все направления</option></select>
+<select id="day" aria-label="Рабочие дни"><option value="">Все графики</option><option value="Пн">Пн–Пт</option><option value="Сб">Суббота</option><option value="other">Дни не указаны</option></select>
+</form>
+<div class="types"><div role="group" aria-label="Категория"><button aria-pressed="true">Все</button><button aria-pressed="false">Врачи</button><button aria-pressed="false">Средний медперсонал</button></div><button id="reset">Сбросить</button></div>
+<div class="stat"><strong aria-live="polite" id="count"></strong><span>Часы работы из перечня, не свободное время для записи.</span></div>
+<div id="results"></div>
+<div id="empty" hidden><h2>Совпадений нет</h2><p>Проверьте фамилию или выберите другое направление.</p><button>Показать всех</button></div>
+<noscript>Для поиска включите JavaScript или перейдите к официальному перечню ниже.</noscript>
+</div></main>
+<footer class="site-footer"><span>Демо редизайна · Неофициальный сайт</span><a id="source" href="https://xn----7sbooikqbug1eg.xn--p1ai/list-of-medical-professionals.html" target="_blank" rel="noopener">Официальный перечень ↗</a></footer>
+<dialog aria-labelledby="name" data-lenis-prevent><button id="close" aria-label="Закрыть профиль">×</button><p class="eyebrow" id="row"></p><h2 id="name"></h2><p id="post"></p><dl><dt>График по перечню</dt><dd id="hours"></dd><dt>Учебное заведение</dt><dd id="school"></dd></dl><p id="note"></p><p>Перед поездкой уточните график в санатории. Сведения о квалификации и документах приведены в официальном перечне.</p><a id="more" target="_blank" rel="noopener">Открыть перечень ↗</a></dialog>
+</body></html>
+
